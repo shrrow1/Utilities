@@ -1,3 +1,7 @@
+# TODO https://huggingface.co/LH-Tech-AI/GyroScope
+# TODO https://www.reddit.com/r/LocalLLaMA/comments/1sikgua/new_model_gyroscope_rotates_images_correctly/
+# TODO sudo unshare --net <command>
+# TODO https://share.google/aimode/vHEnpdp8KOliLMmH5
 import argparse
 import logging
 import os
