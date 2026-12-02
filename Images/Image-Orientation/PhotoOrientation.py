@@ -181,9 +181,12 @@ class PhotoOrienter:
             payload = {
                 "model": self.ollama_model,
                 "prompt": (
-                    "Look at the sky, ground, horizon, water, or objects in this image. "
-                    "Decide if it is upright (0), rotated 90 degrees clockwise, upside down (180), "
-                    "or rotated 270 degrees clockwise to make it upright."
+                    "Look at  either "
+                    " - the sky, ground, horizon, water, or objects in this image. "
+                    " - the position of the eyes, nose, and mouth if there are faces. "
+                    " - text if it is present "
+                    "Decide if it is upright (0), rotated 90 degrees clockwise (90), upside down (180), "
+                    "or rotated 270 degrees clockwise (270)."
                 ),
                 "images": [img_base64],
                 "stream": False,
