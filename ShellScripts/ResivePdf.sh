@@ -1,0 +1,1 @@
+gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/ebook -dNOPAUSE -dQUIET -dUseFastColor -dBATCH -sOutputFile=${1%.pdf}-resized.pdf ${1}
